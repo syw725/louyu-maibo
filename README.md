@@ -132,6 +132,12 @@ scripts\cloud_link_start.cmd
 
 ---
 
-## 九、License
+## 九、作者与联系
+
+- 作者：[@syw725](https://github.com/syw725)
+- 团队：吉祥三宝 · 郑州航空工业管理学院
+- 交流：欢迎在 **Issues** 提问或交流，也欢迎 Star ⭐
+
+## 十、License
 
 仅供学习交流与赛事存档使用，转载请注明出处。
