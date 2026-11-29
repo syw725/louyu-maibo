@@ -1,0 +1,43 @@
+# 赛题三 · 校园建筑健康状态监测与预警系统（RK2206 板端）
+# 放在 applications/sample/wifi-iot/app/campus_monitor/ 下编译
+
+static_library("campus_monitor_example") {
+  sources = [
+    "campus_monitor.c",
+    "threshold.c",
+    "sensors.c",
+    "crack.c",
+    "alarm.c",
+    "report.c",
+    "lcd.c",
+    "lcd_ui.c",
+    "net_udp.c",
+  ]
+
+  include_dirs = [
+    ".",
+    "//utils/native/lite/include",
+    "//utils/native/lite/hals/file",
+    "//base/iot_hardware/peripheral/interfaces/kits",
+    "//device/rockchip/rk2206/adapter/include",
+    "//device/rockchip/rk2206/adapter/include/lz_hardware/",
+    "//device/rockchip/rk2206/sdk_liteos/board/include",
+    "//third_party/musl/porting/liteos_m/kernel/include",
+    "//third_party/lwip/src/include",
+    "//third_party/lwip/src/include/lwip",
+    "//kernel/liteos_m/kernel/include",
+    "//kernel/liteos_m/kernel/arch/include",
+    "//kernel/liteos_m/utils",
+    "//kernel/liteos_m/kal/cmsis",
+  ]
+
+  cflags = [
+    "-Wall",
+    "-Wno-unused-parameter",
+  ]
+
+  deps = [
+    "//device/rockchip/hardware:hardware",
+    "//kernel/liteos_m/kal/posix",
+  ]
+}

@@ -1,0 +1,37 @@
+# --- 系统 / 编辑器 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- 鸿蒙 / ArkTS ---
+.hvigor/
+hvigor/
+build/
+.preview/
+oh_modules/
+node_modules/
+*.hap
+*.hsp
+*.har
+build-profile.json5.bak
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.log
+bridge_*.log
+.venv/
+venv/
+
+# --- 密钥 / 本地配置 ---
+ai_key.txt
+*huawei_maas_key.txt
+deepseek_key.txt
+local.properties
+.env
+
+# --- 其他 ---
+*.tmp
+*.bak
